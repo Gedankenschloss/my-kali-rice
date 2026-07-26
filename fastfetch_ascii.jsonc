@@ -1,0 +1,47 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    
+    "logo": {
+        "type": "file",
+        "source": "/home/kali/.config/fastfetch/makima_ascii.txt",
+        "color": {
+            "1": "red",
+            "2": "red"
+        }
+    },
+
+    "display": {
+        "separator": " < ",
+        "color": {
+            "keys": "red",
+            "values": "white"
+        },
+        "key": {
+            "width": 12
+        }
+    },
+
+    "modules": [
+        "title",
+        "separator",
+        {
+            "type": "custom",
+            "format": "I want to control everything.",
+            "key": " "
+        },
+        "separator",
+        "os",
+        "host",
+        "kernel",
+        "uptime",
+        "shell",
+        "terminal",
+        "cpu",
+        "memory",
+        "break",
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}
